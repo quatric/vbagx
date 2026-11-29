@@ -550,3 +550,11 @@ And many others who have contributed over the years!
 - [Mocha](https://github.com/wiiu-env/MochaPayload) — USB storage access for the native Wii U build
 - [Bloopair](https://github.com/GaryOderNichts/Bloopair) — Bluetooth controller pairing for the native Wii U build
 - [Change History (CHANGELOG.md)](CHANGELOG.md)
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
